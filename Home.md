@@ -11,6 +11,6 @@ Ferramenta Utilizada: Figma
 [Protótipo - Projeto de software (1).zip](https://github.com/user-attachments/files/32197340/Prototipo.-.Projeto.de.software.1.zip)
 
 #Sequência de Telas Alternativas:
-[Protótipo - sequência de telas Projeto (2).pdf](https://github.com/user-attachments/files/32441447/Prototipo.-.sequencia.de.telas.Projeto.2.pdf)
+[Telas Alternativas.zip](https://github.com/user-attachments/files/32442004/Telas.Alternativas.zip)
 
 #Vídeo explicativo: 
